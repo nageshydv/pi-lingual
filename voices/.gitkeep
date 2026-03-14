@@ -1,0 +1,9 @@
+# Voice model files go here.
+# They are excluded from git due to file size.
+# Run setup.sh to download them automatically.
+#
+# Expected files:
+#   en_US-lessac-medium.onnx
+#   en_US-lessac-medium.onnx.json
+#   sk_SK-lili-medium.onnx
+#   sk_SK-lili-medium.onnx.json

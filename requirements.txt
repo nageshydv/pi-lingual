@@ -1,0 +1,11 @@
+openai-whisper
+sounddevice
+numpy
+requests
+pyaudio
+scipy
+gtts
+piper-tts
+pathvalidate
+onnxruntime
+piper-phonemize
